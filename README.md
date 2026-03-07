@@ -13,8 +13,6 @@ wallet, view their XLM balance, send payments, and track transaction history
 
 ---
 
-## 📸 Screenshot
-![StellarPay Dashboard](./screenshot.png)
 
 ---
 
