@@ -1,73 +1,136 @@
-# Getting Started with Create React App
+# StellarPay 🌟
+### Stellar dApp – White Belt Level 1 | Rise In Monthly Builder Challenge
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+StellarPay is a fully functional decentralized application (dApp) built on 
+the Stellar blockchain testnet. It allows users to connect their Freighter 
+wallet, view their XLM balance, send payments, and track transaction history 
+— all from a clean, modern React interface.
 
-## Available Scripts
+---
 
-In the project directory, you can run:
+## 🚀 Live Demo
+👉 https://govindmote.github.io/stellar-pay-dapp
 
-### `npm start`
+---
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+## 📸 Screenshot
+![StellarPay Dashboard](./screenshot.png)
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+---
 
-### `npm test`
+## ✅ Features Built (Level 1 Requirements)
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+### 1. Wallet Connection
+- Connect and disconnect Freighter wallet with one click
+- Displays shortened wallet address (GCDA...QSFB format)
+- Detects if Freighter is installed — shows install prompt if not
 
-### `npm run build`
+### 2. XLM Balance Display
+- Fetches real-time XLM balance from Stellar Horizon testnet
+- Refresh button to manually update balance
+- Handles unfunded accounts with clear error message
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+### 3. Send XLM Payments
+- Send XLM to any valid Stellar address
+- Amount input with XLM label
+- Transaction signed via Freighter popup
+- Shows transaction hash with Stellar Expert explorer link on success
+- Shows clear error message on failure
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+### 4. Transaction History
+- Displays last 8 payments (sent and received)
+- Shows direction (↑ sent / ↓ received)
+- Shows counterparty address, amount, and date
+- Auto-refreshes after each new transaction
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+### 5. Testnet Faucet
+- One-click Friendbot funding (10,000 testnet XLM)
+- Shows success/failure result
+- Displays your full public key for reference
 
-### `npm run eject`
+---
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+## 🛠 Tech Stack
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+| Technology | Purpose |
+|---|---|
+| React 18 | Frontend framework |
+| @stellar/stellar-sdk v14 | Transaction building and signing |
+| @stellar/freighter-api v6 | Wallet connection and signing |
+| Stellar Horizon Testnet | Blockchain API for balance and history |
+| GitHub Pages | Deployment |
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+---
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+## 🏗 Run Locally
 
-## Learn More
+### Prerequisites
+- Node.js v18 or higher
+- Freighter browser extension installed
+- Freighter set to Test SDF Network (Testnet)
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+### Steps
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+1. Clone the repository:
+   git clone https://github.com/govindmote/stellar-pay-dapp.git
 
-### Code Splitting
+2. Navigate into the project:
+   cd stellar-pay-dapp
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+3. Install dependencies:
+   npm install
 
-### Analyzing the Bundle Size
+4. Start the development server:
+   npm start
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+5. Open your browser and go to:
+   http://localhost:3000
 
-### Making a Progressive Web App
+6. Connect your Freighter wallet and make sure it is set to Testnet
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+7. Use the Faucet tab to fund your wallet with testnet XLM
 
-### Advanced Configuration
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+## 💧 Fund Your Testnet Wallet
 
-### Deployment
+Use the built-in Faucet tab in the app, or run:
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+   curl "https://friendbot.stellar.org?addr=YOUR_PUBLIC_KEY"
 
-### `npm run build` fails to minify
+Or visit: https://friendbot.stellar.org
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+---
+
+## 📦 Deploy to GitHub Pages
+
+   npm run deploy
+
+App will be live at: https://govindmote.github.io/stellar-pay-dapp
+
+---
+
+## 🌐 Useful Links
+
+- Stellar Developer Docs: https://developers.stellar.org
+- Horizon Testnet API: https://horizon-testnet.stellar.org
+- Freighter Wallet: https://freighter.app
+- Stellar Expert Explorer: https://stellar.expert/explorer/testnet
+- Friendbot Faucet: https://friendbot.stellar.org
+
+---
+
+## 👨‍💻 Author
+
+**Govind Mote**
+GitHub: https://github.com/govindmote
+Built for Rise In – Stellar Monthly Builder Challenge
+Level 1: White Belt ✅
+
+---
+
+## 📄 License
+MIT License – free to use and modify
 ## Screenshots
 
 <img src="https://github.com/user-attachments/assets/73cc9788-5f07-4548-b19d-40f01537a232" width="600" />
