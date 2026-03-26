@@ -1,13 +1,13 @@
 {
   "files": {
     "main.css": "/stellar-pay-dapp/static/css/main.112f78ee.css",
-    "main.js": "/stellar-pay-dapp/static/js/main.e86e4700.js",
+    "main.js": "/stellar-pay-dapp/static/js/main.3455ac17.js",
     "index.html": "/stellar-pay-dapp/index.html",
     "main.112f78ee.css.map": "/stellar-pay-dapp/static/css/main.112f78ee.css.map",
-    "main.e86e4700.js.map": "/stellar-pay-dapp/static/js/main.e86e4700.js.map"
+    "main.3455ac17.js.map": "/stellar-pay-dapp/static/js/main.3455ac17.js.map"
   },
   "entrypoints": [
     "static/css/main.112f78ee.css",
-    "static/js/main.e86e4700.js"
+    "static/js/main.3455ac17.js"
   ]
 }
